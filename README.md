@@ -246,8 +246,8 @@
 <table border="0">
   <tr>
     <td align="center" valign="top" width="50%">
-      <h3><img src="https://api.iconify.design/lucide/sparkles.svg?color=%2358A6FF" width="24" align="absmiddle" /> AI Upscaler & Background Remover</h3>
-      <p><i>Amplía imágenes ×2 o ×4 con Real-ESRGAN y quita fondos con U²-Net, una a una o por lotes, todo en tu equipo con WebGPU o WebAssembly.</i></p>
+      <h3><img src="https://api.iconify.design/lucide/sparkles.svg?color=%2358A6FF" width="24" align="absmiddle" /> AI Image Upscaler & Background Remover</h3>
+      <p><i>Amplía fotos y anime ×2, ×4 o a un ancho exacto con Real-ESRGAN y quita fondos con U²-Net, una a una o por lotes, todo en tu equipo con WebGPU o WebAssembly.</i></p>
       <p><sub>WXT · Vue 3 · ONNX Runtime Web · WebGPU</sub></p>
       <a href="https://chromewebstore.google.com/detail/ai-upscaler-background-re/akfcbifmheikdgccbnlhdmfdnfcpobpp" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
