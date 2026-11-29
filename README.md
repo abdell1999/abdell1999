@@ -358,10 +358,12 @@
       <br><br>
     </td>
     <td align="center" valign="top" width="50%">
-      <h3><img src="https://api.iconify.design/lucide/git-branch.svg?color=%2358A6FF" width="24" align="absmiddle" /> ABRgit</h3>
-      <p><i>Cliente de Git de escritorio con grafo de commits y un repositorio por pestaña, para Windows y Linux. Necesita Git instalado.</i></p>
-      <p><sub>Tauri 2 · Rust · Nuxt · TypeScript · Tailwind CSS</sub></p>
+      <h3><img src="https://api.iconify.design/lucide/git-branch.svg?color=%2358A6FF" width="24" align="absmiddle" /> ABRGit</h3>
+      <p><i>Cliente de Git de escritorio para Windows y Linux: grafo de commits, stage por líneas, rebase interactivo, conflictos, Git Flow, pull requests y Ctrl+Z para deshacer. Usa el Git del sistema.</i></p>
+      <p><sub>Tauri 2 · Rust · Nuxt 4 · TypeScript · Git CLI</sub></p>
       <a href="https://github.com/abdell1999/abrgit-public/releases" target="_blank"><img src="https://img.shields.io/badge/Descargas_Windows_%26_Linux-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargas para Windows y Linux"/></a>
+      &nbsp;
+      <a href="https://abdell.dev/proyectos/abrgit/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
   </tr>
