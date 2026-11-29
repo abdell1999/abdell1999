@@ -136,7 +136,7 @@
       <h3><img src="https://api.iconify.design/lucide/arrow-left-right.svg?color=%2358A6FF" width="26" align="absmiddle" /> ABR Transfer</h3>
       <p><i>Pasa archivos y carpetas entre equipos de la misma red sin nube. Sesión temporal con QR, PIN para aceptar cada conexión, pausa y reanudación y verificación SHA-256. Se puede recibir desde cualquier navegador.</i></p>
       <p><sub>Tauri 2 · Rust · axum · Nuxt 3 · TypeScript</sub></p>
-      <a href="https://github.com/abdell1999/abr-transfer-public/releases" target="_blank"><img src="https://img.shields.io/badge/Descargas_Windows_%26_Linux-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargas para Windows y Linux"/></a>
+      <a href="https://github.com/abdell1999/abr-transfer-public/releases/latest" target="_blank"><img src="https://img.shields.io/badge/Descargas_Windows_%26_Linux-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargas para Windows y Linux"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/abr-transfer/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
@@ -347,12 +347,12 @@
 <table border="0">
   <tr>
     <td align="center" valign="top" width="50%">
-      <h3><img src="https://api.iconify.design/lucide/eye.svg?color=%2358A6FF" width="24" align="absmiddle" /> ABR Image Viewer</h3>
+      <h3><img src="https://api.iconify.design/lucide/eye.svg?color=%2358A6FF" width="24" align="absmiddle" /> ABR Viewer</h3>
       <p><i>Visor de imágenes para Windows, Linux y el navegador con mosaico configurable: varias imágenes a la vez, cada una con su zoom y su giro. Galería, EXIF y atajos reasignables. Instalador de 2 MB.</i></p>
       <p><sub>Tauri 2 · Rust · Nuxt 4 · Web Workers</sub></p>
       <a href="https://imageviewer.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_web-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la web"/></a>
       &nbsp;
-      <a href="https://github.com/abdell1999/image-viewer-public/releases" target="_blank"><img src="https://img.shields.io/badge/Descargas_Windows_%26_Linux-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargas para Windows y Linux"/></a>
+      <a href="https://github.com/abdell1999/image-viewer-public/releases/latest" target="_blank"><img src="https://img.shields.io/badge/Descargas_Windows_%26_Linux-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargas para Windows y Linux"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/image-viewer/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
@@ -361,7 +361,7 @@
       <h3><img src="https://api.iconify.design/lucide/git-branch.svg?color=%2358A6FF" width="24" align="absmiddle" /> ABRGit</h3>
       <p><i>Cliente de Git de escritorio para Windows y Linux: grafo de commits, stage por líneas, rebase interactivo, conflictos, Git Flow, pull requests y Ctrl+Z para deshacer. Usa el Git del sistema.</i></p>
       <p><sub>Tauri 2 · Rust · Nuxt 4 · TypeScript · Git CLI</sub></p>
-      <a href="https://github.com/abdell1999/abrgit-public/releases" target="_blank"><img src="https://img.shields.io/badge/Descargas_Windows_%26_Linux-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargas para Windows y Linux"/></a>
+      <a href="https://github.com/abdell1999/abrgit-public/releases/latest" target="_blank"><img src="https://img.shields.io/badge/Descargas_Windows_%26_Linux-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargas para Windows y Linux"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/abrgit/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
