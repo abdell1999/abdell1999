@@ -228,8 +228,8 @@
   <tr>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/dumbbell.svg?color=%2358A6FF" width="24" align="absmiddle" /> ABR Liftlog</h3>
-      <p><i>Registro de entrenamientos de gimnasio para el móvil: rutinas, series con peso, repeticiones y RIR, calendario de adherencia y estadísticas. Funciona sin conexión y hace copias en Google Drive.</i></p>
-      <p><sub>React 19 · TypeScript · Dexie · Recharts · Workbox</sub></p>
+      <p><i>Registro de entrenamientos de gimnasio para el móvil: rutinas listas para usar, series, descanso con aviso, calendario y estadísticas. Funciona sin conexión y se sincroniza por Google Drive.</i></p>
+      <p><sub>React 19 · TypeScript · Dexie · Google Drive API · Workbox</sub></p>
       <a href="https://liftlog.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_web-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la web"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/abr-liftlog/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
