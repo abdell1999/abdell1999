@@ -256,8 +256,8 @@
     </td>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/mic.svg?color=%2358A6FF" width="24" align="absmiddle" /> Simple TTS</h3>
-      <p><i>Lee en voz alta cualquier texto de una web en Chrome y Edge, con las voces del propio navegador, con cola de lectura, resaltado de lo que se lee y tres modos de reproductor.</i></p>
-      <p><sub>WXT · Vue 3 · Chrome TTS API · Offscreen API</sub></p>
+      <p><i>Lee en voz alta webs y PDF en Chrome y Edge, con las voces del navegador o voces Piper sin conexión, con resaltado en la página, clic para leer y cola de lectura.</i></p>
+      <p><sub>WXT · Vue 3 · Chrome TTS API · Piper · pdf.js</sub></p>
       <a href="https://chromewebstore.google.com/detail/simple-tts/mnnhakddcadkcichdgimoennpkfkcalk" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
       <a href="https://simpletts.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Presentaci%C3%B3n-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Presentación"/></a>
