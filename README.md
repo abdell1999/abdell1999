@@ -278,8 +278,8 @@
     </td>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/video.svg?color=%2358A6FF" width="24" align="absmiddle" /> Video Accessibility</h3>
-      <p><i>Los atajos de teclado de YouTube en cualquier vídeo HTML: saltos por porcentaje, velocidad, bucle A-B, filtros y modo cine, solo en las webs que tú eliges.</i></p>
-      <p><sub>WXT · Vue 3 · Shadow DOM · MutationObserver</sub></p>
+      <p><i>Los atajos de teclado de YouTube en cualquier vídeo HTML, con subtítulos propios, volumen por encima del 100 %, modo noche y valores de inicio por web, solo en las webs que tú eliges.</i></p>
+      <p><sub>WXT · Vue 3 · Web Audio API · Shadow DOM</sub></p>
       <a href="https://chromewebstore.google.com/detail/video-accessibility/gkegicinlfihnoblalflbjhiamghfgap" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/video-accessibility/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
