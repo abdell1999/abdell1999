@@ -330,7 +330,7 @@
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/thumbs-up.svg?color=%2358A6FF" width="24" align="absmiddle" /> YouTube Like Shortcut</h3>
       <p><i>Da like al vídeo o Short de YouTube que estás viendo con una tecla, como en TikTok. Atajo configurable, en 15 idiomas y sin recoger datos.</i></p>
-      <p><sub>WXT · TypeScript · Web Audio API</sub></p>
+      <p><sub>WXT · TypeScript · Web Audio API · Vitest</sub></p>
       <a href="https://chromewebstore.google.com/detail/youtube-like-shortcut/lcpkmnlnllegnfhanjoeeejmnhgpnclm" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/youtube-like-shortcut/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
