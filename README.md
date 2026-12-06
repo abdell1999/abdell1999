@@ -83,13 +83,22 @@
 <br><br>
 
 <h2 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="30" align="absmiddle" /> Proyectos Destacados</h2>
-<p align="center">25 aplicaciones, extensiones y librerías que he hecho y mantengo. Casi todas funcionan enteras en tu dispositivo.<br>La mayoría tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecha por dentro.</p>
+<p align="center">26 aplicaciones, extensiones y librerías que he hecho y mantengo. Casi todas funcionan enteras en tu dispositivo.<br>La mayoría tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecha por dentro.</p>
 
 <br>
 
 <div align="center">
 <table border="0">
   <tr>
+    <td align="center" valign="top" width="50%">
+      <h3><img src="https://api.iconify.design/lucide/accessibility.svg?color=%2358A6FF" width="26" align="absmiddle" /> Vado</h3>
+      <p><i>Auditor de accesibilidad web con backend propio. Un navegador real recorre el sitio con axe-core y el avance llega en directo. Lo que bloquean los anti-bots se audita con su extensión de Chrome.</i></p>
+      <p><sub>NestJS · Angular · PostgreSQL · BullMQ · Puppeteer</sub></p>
+      <a href="https://vado.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_demo-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la demo"/></a>
+      &nbsp;
+      <a href="https://abdell.dev/proyectos/vado/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
+      <br><br>
+    </td>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/file-text.svg?color=%2358A6FF" width="26" align="absmiddle" /> Awesome Editor</h3>
       <p><i>Mi alternativa a CKEditor y TinyMCE. Un solo núcleo en TypeScript, sin framework, con componentes para Vue, Nuxt, React y Angular y un elemento <code>&lt;awesome-editor&gt;</code> para cualquier otra web. Exporta a HTML, Markdown, Word y PDF.</i></p>
@@ -99,6 +108,8 @@
       <a href="https://abdell.dev/proyectos/awesome-editor/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/utensils.svg?color=%2358A6FF" width="26" align="absmiddle" /> MenuCreator</h3>
       <p><i>Carta digital para bares y restaurantes. El hostelero la edita desde el móvil con precios, fotos, los 14 alérgenos y platos agotados en mitad del servicio; el cliente la abre con un QR.</i></p>
@@ -110,8 +121,6 @@
       <a href="https://abdell.dev/proyectos/menucreator/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/book-open.svg?color=%2358A6FF" width="26" align="absmiddle" /> ABReader</h3>
       <p><i>Lector de libros electrónicos para web y escritorio. 11 formatos, entre ellos EPUB y PDF, anotaciones, vocabulario con repaso y lectura en voz alta con voces neuronales que se ejecutan en tu dispositivo.</i></p>
@@ -121,6 +130,8 @@
       <a href="https://abdell.dev/proyectos/abreader/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/audio-lines.svg?color=%2358A6FF" width="26" align="absmiddle" /> TranscribeLocal</h3>
       <p><i>Transcribe audio y vídeo con Whisper dentro del navegador. Corrección frase a frase escuchando el audio, distinción de hablantes, resumen con un modelo local y exportación a SRT, VTT y Markdown.</i></p>
@@ -130,8 +141,6 @@
       <a href="https://abdell.dev/proyectos/transcribe-local/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/arrow-left-right.svg?color=%2358A6FF" width="26" align="absmiddle" /> ABR Transfer</h3>
       <p><i>Pasa archivos y carpetas entre equipos de la misma red sin nube. Sesión temporal con QR, PIN para aceptar cada conexión, pausa y reanudación y verificación SHA-256. Se puede recibir desde cualquier navegador.</i></p>
@@ -141,6 +150,8 @@
       <a href="https://abdell.dev/proyectos/abr-transfer/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/map-pin.svg?color=%2358A6FF" width="26" align="absmiddle" /> BlueDrop</h3>
       <p><i>App nativa de Android que guarda dónde has aparcado en cuanto el móvil se desconecta del Bluetooth del coche, sin abrir la app. Mapa, historial con notas y fotos y widget. Sin anuncios ni cuentas.</i></p>
@@ -152,6 +163,7 @@
       <a href="https://abdell.dev/proyectos/bluedrop/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
+    <td align="center" valign="top" width="50%"></td>
   </tr>
 </table>
 </div>
