@@ -101,9 +101,9 @@
     </td>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/file-text.svg?color=%2358A6FF" width="26" align="absmiddle" /> Awesome Editor</h3>
-      <p><i>Mi alternativa a CKEditor y TinyMCE. Un solo núcleo en TypeScript, sin framework, con componentes para Vue, Nuxt, React y Angular y un elemento <code>&lt;awesome-editor&gt;</code> para cualquier otra web. Exporta a HTML, Markdown, Word y PDF.</i></p>
+      <p><i>Mi alternativa a CKEditor y TinyMCE, publicada en npm. Un núcleo en TypeScript sin framework, con componentes para Vue, Nuxt, React y Angular y un elemento <code>&lt;awesome-editor&gt;</code>. Exporta a Word y PDF.</i></p>
       <p><sub>TypeScript · Vue · React · Angular · Web Components</sub></p>
-      <a href="https://editor.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_web-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la web"/></a>
+      <a href="https://awesomeeditor.com/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_web-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la web"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/awesome-editor/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
