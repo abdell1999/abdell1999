@@ -83,7 +83,7 @@
 <br><br>
 
 <h2 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="30" align="absmiddle" /> Proyectos Destacados</h2>
-<p align="center">26 aplicaciones, extensiones y librerías que he hecho y mantengo. Casi todas funcionan enteras en tu dispositivo.<br>La mayoría tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecha por dentro.</p>
+<p align="center">27 aplicaciones, extensiones y librerías que he hecho y mantengo. Casi todas funcionan enteras en tu dispositivo.<br>La mayoría tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecha por dentro.</p>
 
 <br>
 
@@ -172,7 +172,7 @@
 
 <div align="center">
 <details>
-<summary><b>Ver los otros 20 proyectos</b></summary>
+<summary><b>Ver los otros 21 proyectos</b></summary>
 <br>
 <h3 align="center">Aplicaciones web</h3>
 
@@ -386,6 +386,20 @@
       <a href="https://abdell.dev/proyectos/abrgit/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3><img src="https://api.iconify.design/lucide/refresh-cw.svg?color=%2358A6FF" width="24" align="absmiddle" /> tauri-update-flow</h3>
+      <p><i>Librería MIT para avisar de versiones nuevas en apps de Tauri 2: descarga con progreso, instala al reiniciar o al cerrar y pregunta si la app está ocupada. La usan mis cuatro apps.</i></p>
+      <p><sub>TypeScript · Rust · Tauri 2 · Vue 3 · Nuxt</sub></p>
+      <a href="https://www.npmjs.com/package/tauri-update-flow" target="_blank"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/></a>
+      &nbsp;
+      <a href="https://github.com/abdell1999/tauri-update-flow" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código en GitHub"/></a>
+      &nbsp;
+      <a href="https://abdell.dev/proyectos/tauri-update-flow/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
+      <br><br>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
