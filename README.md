@@ -387,6 +387,13 @@
       <br><br>
     </td>
   </tr>
+</table>
+
+<br>
+
+<h3 align="center">Librerías</h3>
+
+<table border="0">
   <tr>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/refresh-cw.svg?color=%2358A6FF" width="24" align="absmiddle" /> tauri-update-flow</h3>
