@@ -172,7 +172,7 @@
 
 <div align="center">
 <details>
-<summary><b>Ver los otros 21 proyectos</b></summary>
+<summary><b>Ver los otros 22 proyectos</b></summary>
 <br>
 <h3 align="center">Aplicaciones web</h3>
 
@@ -406,7 +406,17 @@
       <a href="https://abdell.dev/proyectos/tauri-update-flow/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
-    <td width="50%"></td>
+    <td align="center" valign="top" width="50%">
+      <h3><img src="https://api.iconify.design/lucide/package.svg?color=%2358A6FF" width="24" align="absmiddle" /> tauri-release-kit</h3>
+      <p><i>Herramienta MIT para publicar releases firmadas de apps de Tauri 2 desde tu equipo: Windows en local, Linux en Docker, latest.json y release en GitHub. Configurada en mis cuatro apps.</i></p>
+      <p><sub>TypeScript · Node.js · Docker · GitHub CLI</sub></p>
+      <a href="https://www.npmjs.com/package/tauri-release-kit" target="_blank"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/></a>
+      &nbsp;
+      <a href="https://github.com/abdell1999/tauri-release-kit" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código en GitHub"/></a>
+      &nbsp;
+      <a href="https://abdell.dev/proyectos/tauri-release-kit/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
+      <br><br>
+    </td>
   </tr>
 </table>
 
