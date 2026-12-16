@@ -83,7 +83,7 @@
 <br><br>
 
 <h2 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="30" align="absmiddle" /> Proyectos Destacados</h2>
-<p align="center">28 aplicaciones, extensiones y librerías que he hecho y mantengo. Casi todas funcionan enteras en tu dispositivo.<br>La mayoría tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecha por dentro.</p>
+<p align="center">29 aplicaciones, extensiones y librerías que he hecho y mantengo. Casi todas funcionan enteras en tu dispositivo.<br>La mayoría tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecha por dentro.</p>
 
 <br>
 
@@ -172,7 +172,7 @@
 
 <div align="center">
 <details>
-<summary><b>Ver los otros 23 proyectos</b></summary>
+<summary><b>Ver los otros 24 proyectos</b></summary>
 <br>
 <h3 align="center">Aplicaciones web</h3>
 
@@ -430,7 +430,17 @@
       <a href="https://abdell.dev/proyectos/locale-flow/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
-    <td width="50%"></td>
+    <td align="center" valign="top" width="50%">
+      <h3><img src="https://api.iconify.design/lucide/hard-drive-download.svg?color=%2358A6FF" width="24" align="absmiddle" /> ai-model-fetch</h3>
+      <p><i>Librería MIT que descarga modelos de IA en el navegador, con progreso, cancelación y sha256, y los guarda en Cache Storage u OPFS. Sale del código repetido en cuatro de mis apps.</i></p>
+      <p><sub>TypeScript · Vue · OPFS · Cache Storage</sub></p>
+      <a href="https://www.npmjs.com/package/ai-model-fetch" target="_blank"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/></a>
+      &nbsp;
+      <a href="https://github.com/abdell1999/ai-model-fetch" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código en GitHub"/></a>
+      &nbsp;
+      <a href="https://abdell.dev/proyectos/ai-model-fetch/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
+      <br><br>
+    </td>
   </tr>
 </table>
 
