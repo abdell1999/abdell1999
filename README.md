@@ -83,7 +83,7 @@
 <br><br>
 
 <h2 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="30" align="absmiddle" /> Proyectos Destacados</h2>
-<p align="center">27 aplicaciones, extensiones y librerías que he hecho y mantengo. Casi todas funcionan enteras en tu dispositivo.<br>La mayoría tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecha por dentro.</p>
+<p align="center">28 aplicaciones, extensiones y librerías que he hecho y mantengo. Casi todas funcionan enteras en tu dispositivo.<br>La mayoría tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecha por dentro.</p>
 
 <br>
 
@@ -172,7 +172,7 @@
 
 <div align="center">
 <details>
-<summary><b>Ver los otros 22 proyectos</b></summary>
+<summary><b>Ver los otros 23 proyectos</b></summary>
 <br>
 <h3 align="center">Aplicaciones web</h3>
 
@@ -417,6 +417,20 @@
       <a href="https://abdell.dev/proyectos/tauri-release-kit/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3><img src="https://api.iconify.design/lucide/languages.svg?color=%2358A6FF" width="24" align="absmiddle" /> locale-flow</h3>
+      <p><i>Librería MIT que elige el idioma de una web o de una extensión de Chrome, recuerda la elección del usuario y revisa los ficheros de traducción. La usan catorce de mis proyectos.</i></p>
+      <p><sub>TypeScript · Vue · Nuxt · React · Angular</sub></p>
+      <a href="https://www.npmjs.com/package/locale-flow" target="_blank"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/></a>
+      &nbsp;
+      <a href="https://github.com/abdell1999/locale-flow" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código en GitHub"/></a>
+      &nbsp;
+      <a href="https://abdell.dev/proyectos/locale-flow/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
+      <br><br>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
