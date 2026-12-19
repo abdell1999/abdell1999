@@ -123,7 +123,7 @@
     </td>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/book-open.svg?color=%2358A6FF" width="26" align="absmiddle" /> ABReader</h3>
-      <p><i>Lector de libros electrónicos para web y escritorio. 11 formatos, entre ellos EPUB y PDF, anotaciones, vocabulario con repaso y lectura en voz alta con voces neuronales que se ejecutan en tu dispositivo.</i></p>
+      <p><i>Lector de libros electrónicos para web y escritorio. 14 formatos, entre ellos EPUB y PDF, anotaciones, vocabulario con repaso y lectura en voz alta con voces neuronales que se ejecutan en tu dispositivo.</i></p>
       <p><sub>Nuxt 4 · TypeScript · Tauri 2 · ONNX Runtime Web · OPFS</sub></p>
       <a href="https://reader.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_web-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la web"/></a>
       &nbsp;
@@ -289,8 +289,8 @@
   <tr>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/image-down.svg?color=%2358A6FF" width="24" align="absmiddle" /> DevExtractor</h3>
-      <p><i>Encuentra las imágenes, SVG, vídeos, fondos CSS y fuentes de una página, también en iframes y shadow DOM, y los descarga sueltos o en un ZIP. Cambia imágenes en vivo para probar alternativas.</i></p>
-      <p><sub>WXT · Vue 3 · JSZip · Offscreen API</sub></p>
+      <p><i>Encuentra las imágenes, SVG, vídeos, fondos CSS y fuentes de una página y los descarga sueltos o en un ZIP. Cambia imágenes en vivo, guarda la página en un HTML y convierte novelas web en EPUB.</i></p>
+      <p><sub>WXT · Vue 3 · JSZip · Readability · EPUB 3</sub></p>
       <a href="https://chromewebstore.google.com/detail/devextractor/lkgndoalgpfelahmogbddekpbhcdinjb" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/devextractor/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
