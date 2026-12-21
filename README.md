@@ -127,7 +127,7 @@
       <p><sub>Nuxt 4 · TypeScript · Tauri 2 · ONNX Runtime Web · OPFS</sub></p>
       <a href="https://reader.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_web-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la web"/></a>
       &nbsp;
-      <a href="https://play.google.com/store/apps/details?id=com.abr.abreader" target="_blank"><img src="https://img.shields.io/badge/Google_Play-pr%C3%B3ximamente-4285F4?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play (próximamente)"/></a>
+      <a href="https://play.google.com/store/apps/details?id=com.abr.abreader" target="_blank"><img src="https://img.shields.io/badge/Google_Play-4285F4?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/abreader/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
