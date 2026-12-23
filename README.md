@@ -174,7 +174,7 @@
 
 <div align="center">
 <details>
-<summary><b>Ver los otros 26 proyectos</b></summary>
+<summary><b>Ver los otros 27 proyectos</b></summary>
 <br>
 <h3 align="center">Aplicaciones web</h3>
 
@@ -483,7 +483,15 @@
       <a href="https://abdell.dev/proyectos/pokestore/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
-    <td width="50%"></td>
+    <td align="center" valign="top" width="50%">
+      <h3><img src="https://api.iconify.design/lucide/link.svg?color=%2358A6FF" width="24" align="absmiddle" /> Short Links & QR</h3>
+      <p><i>Plugin gratuito de WordPress para crear enlaces cortos con tu propio dominio, con estadísticas de clics, códigos QR y API REST. Sin servicios externos.</i></p>
+      <p><sub>WordPress · PHP · MySQL · REST API</sub></p>
+      <a href="https://wordpress.org/plugins/abdell-short-links-qr/" target="_blank"><img src="https://img.shields.io/badge/WordPress.org-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress.org"/></a>
+      &nbsp;
+      <a href="https://abdell.dev/proyectos/short-links-qr/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
+      <br><br>
+    </td>
   </tr>
 </table>
 
