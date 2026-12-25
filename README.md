@@ -1,12 +1,6 @@
 <div align="center">
   <h1>Abdellah Bukad-duh Rappani</h1>
   <p>
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=620&height=40&lines=Desarrollador+Full+Stack+%C2%B7+Software+Craftsman;Nuxt+%C2%B7+Laravel+%C2%B7+Angular+%C2%B7+TypeScript;Arquitectura+Limpia+%26+Software+Local-First" alt="Typing SVG" />
-    </a>
-  </p>
-
-  <p>
     <a href="https://abdell.dev" target="_blank">
       <img src="https://img.shields.io/badge/Web_%26_Blog-abdell.dev-00DC82?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web & Blog"/>
     </a>
@@ -18,24 +12,20 @@
     <a href="mailto:info@abdell.dev">
       <img src="https://img.shields.io/badge/Email-info%40abdell.dev-58A6FF?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email"/>
     </a>
-    &nbsp;
-    <a href="https://github.com/abdell1999" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-abdell1999-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
   </p>
 </div>
 
 <br>
 
 <div align="center">
-  <h3>Desarrollador especializado en soluciones integrales, arquitectura eficiente y privacidad.</h3>
+  <h3>Desarrollador full stack en Almería. Trabajo con Vue, Nuxt, TypeScript, Angular y Laravel.</h3>
   <p>
-    Gestiono el ciclo de vida completo del desarrollo: desde el análisis de requisitos y el diseño de la arquitectura,<br>
-    hasta la implementación, testing automatizado y despliegue continuo.
+    Llevo cuatro años trabajando en proyectos web completos: hablo con el cliente, decido la arquitectura,<br>
+    desarrollo, despliego y arreglo lo que falla en producción.
   </p>
   <p>
-    Mi enfoque prioriza la <b>eficiencia, escalabilidad y arquitecturas local-first</b>,<br>
-    creando <b>librerías reutilizables y módulos agnósticos</b> para optimizar flujos de trabajo y elevar la calidad del código.
+    En mi tiempo libre he hecho 34 proyectos, entre aplicaciones, extensiones de navegador y librerías.<br>
+    Casi todos funcionan en tu dispositivo, sin enviar tus datos a un servidor.
   </p>
   <p>
     <img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white" alt="Nuxt"/>
@@ -49,41 +39,8 @@
 
 <br><br>
 
-<h2 align="center"><img src="https://api.iconify.design/lucide/microscope.svg?color=%2358A6FF" width="30" align="absmiddle" /> Enfoque & Especialización</h2>
-
-<br>
-
-<table align="center" border="0">
-  <tr>
-    <td><img src="https://api.iconify.design/lucide/puzzle.svg?color=%2358A6FF" width="24" align="center" /></td>
-    <td><b>Extensiones de Navegador</b><br>Soluciones orientadas a automatizar tareas complejas, mejorar flujos de trabajo y productividad.</td>
-  </tr>
-  <tr>
-    <td><img src="https://api.iconify.design/lucide/wrench.svg?color=%2358A6FF" width="24" align="center" /></td>
-    <td><b>Ecosistema WordPress & CMS</b><br>Desarrollo avanzado de temas y plugins a medida, priorizando seguridad y tiempos de carga.</td>
-  </tr>
-  <tr>
-    <td><img src="https://api.iconify.design/lucide/refresh-cw.svg?color=%2358A6FF" width="24" align="center" /></td>
-    <td><b>Refactorización & Legacy Code</b><br>Modernización y desacoplamiento de sistemas heredados mediante refactorización progresiva y testing.</td>
-  </tr>
-  <tr>
-    <td><img src="https://api.iconify.design/lucide/package.svg?color=%2358A6FF" width="24" align="center" /></td>
-    <td><b>Arquitectura Modular & Librerías</b><br>Diseño de librerías agnósticas del framework y componentes desacoplados de alto rendimiento.</td>
-  </tr>
-  <tr>
-    <td><img src="https://api.iconify.design/lucide/bot.svg?color=%2358A6FF" width="24" align="center" /></td>
-    <td><b>Integración de IA Local & Edge</b><br>Implementación de modelos on-device (WASM, WebGPU, Whisper) garantizando privacidad absoluta sin servidores.</td>
-  </tr>
-  <tr>
-    <td><img src="https://api.iconify.design/lucide/globe.svg?color=%2358A6FF" width="24" align="center" /></td>
-    <td><b>Accesibilidad & SEO Técnico</b><br>Desarrollo web inclusivo con estándares WCAG, buenas prácticas semánticas y optimización Core Web Vitals.</td>
-  </tr>
-</table>
-
-<br><br>
-
 <h2 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="30" align="absmiddle" /> Proyectos Destacados</h2>
-<p align="center">30 aplicaciones, extensiones y librerías que he hecho y mantengo. Casi todas funcionan enteras en tu dispositivo.<br>La mayoría tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecha por dentro.</p>
+<p align="center">La mayoría de los 34 proyectos tiene en <a href="https://abdell.dev">abdell.dev</a> una guía de uso y otro artículo que explica cómo está hecho por dentro.</p>
 
 <br>
 
