@@ -230,6 +230,8 @@
       <p><sub>WXT · Vue 3 · ONNX Runtime Web · WebGPU</sub></p>
       <a href="https://chromewebstore.google.com/detail/ai-upscaler-background-re/akfcbifmheikdgccbnlhdmfdnfcpobpp" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
+      <a href="https://microsoftedge.microsoft.com/addons/detail/gcgfllapmamibbjechckkhdjknjmbpio" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
+      &nbsp;
       <a href="https://abdell.dev/proyectos/ai-upscaler/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
@@ -252,6 +254,8 @@
       <p><sub>WXT · Vue 3 · JSZip · Readability · EPUB 3</sub></p>
       <a href="https://chromewebstore.google.com/detail/devextractor/lkgndoalgpfelahmogbddekpbhcdinjb" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
+      <a href="https://microsoftedge.microsoft.com/addons/detail/mcjncnocjmbagcieapepcjhliflfkboc" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
+      &nbsp;
       <a href="https://abdell.dev/proyectos/devextractor/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
@@ -260,6 +264,8 @@
       <p><i>Los atajos de teclado de YouTube en cualquier vídeo HTML, con subtítulos propios, volumen por encima del 100 %, modo noche y valores de inicio por web, solo en las webs que tú eliges.</i></p>
       <p><sub>WXT · Vue 3 · Web Audio API · Shadow DOM</sub></p>
       <a href="https://chromewebstore.google.com/detail/video-accessibility/gkegicinlfihnoblalflbjhiamghfgap" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
+      &nbsp;
+      <a href="https://microsoftedge.microsoft.com/addons/detail/aohimakjbmfmbkpjeemdogmhkedmfcaj" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/video-accessibility/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
@@ -272,6 +278,8 @@
       <p><sub>WXT · Vue 3 · Zod · DOMPurify</sub></p>
       <a href="https://chromewebstore.google.com/detail/reddit-archive/eiocepcbcfpeiehcgdoghdgonmjgconn" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
+      <a href="https://microsoftedge.microsoft.com/addons/detail/jaopnejmdcpjbbhokgenmbgdlbkeagbc" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
+      &nbsp;
       <a href="https://abdell.dev/proyectos/reddit-archive/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
@@ -280,6 +288,8 @@
       <p><i>Abre con un clic las páginas que revisas cada día, en modo normal, incógnito o los dos. Avisa cuando toca volver a mirarlas y guarda notas con historial. En 13 idiomas.</i></p>
       <p><sub>WXT · React 19 · Zod · Chrome Alarms</sub></p>
       <a href="https://chromewebstore.google.com/detail/dualroute/dncknellidppghfbonbigngaidncjigg" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
+      &nbsp;
+      <a href="https://microsoftedge.microsoft.com/addons/detail/cocinllgcpkllilefdfonfgioffaeihh" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/dualroute/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
@@ -292,6 +302,8 @@
       <p><sub>WXT · React 19 · Chrome Cookies · Chrome Browsing Data</sub></p>
       <a href="https://chromewebstore.google.com/detail/cookie-nuke/mnklbdnmhgojhbeejmaoofonlobocekm" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
+      <a href="https://microsoftedge.microsoft.com/addons/detail/kajenaghbhegojpjdmddpjdjccpagpfi" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
+      &nbsp;
       <a href="https://abdell.dev/proyectos/cookie-nuke/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
@@ -300,6 +312,8 @@
       <p><i>Descarga en .srt los subtítulos de YouTube, con los automáticos rehechos en frases completas, y proyecta tus propios .srt o .vtt con tipografía OpenDyslexic y alto contraste.</i></p>
       <p><sub>WXT · Vue 3 · vue-i18n · Shadow DOM</sub></p>
       <a href="https://chromewebstore.google.com/detail/subfetch-for-youtube/kdhbkkklpmmlcoljjefjbfcldgndebdc" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
+      &nbsp;
+      <a href="https://microsoftedge.microsoft.com/addons/detail/jmjfafgioeglebdakofmhhmddjhimpko" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/subfetch/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
@@ -311,6 +325,8 @@
       <p><i>Da like al vídeo o Short de YouTube que estás viendo con una tecla, como en TikTok. Atajo configurable, en 15 idiomas y sin recoger datos.</i></p>
       <p><sub>WXT · TypeScript · Web Audio API · Vitest</sub></p>
       <a href="https://chromewebstore.google.com/detail/youtube-like-shortcut/lcpkmnlnllegnfhanjoeeejmnhgpnclm" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
+      &nbsp;
+      <a href="https://microsoftedge.microsoft.com/addons/detail/olppmegmllahkaaomeoimppgkcaioami" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/youtube-like-shortcut/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
