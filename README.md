@@ -232,14 +232,18 @@
       &nbsp;
       <a href="https://microsoftedge.microsoft.com/addons/detail/gcgfllapmamibbjechckkhdjknjmbpio" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
       &nbsp;
+      <a href="https://addons.mozilla.org/firefox/addon/image-upscaler/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
+      &nbsp;
       <a href="https://abdell.dev/proyectos/ai-upscaler/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/mic.svg?color=%2358A6FF" width="24" align="absmiddle" /> Simple TTS</h3>
-      <p><i>Lee en voz alta webs y PDF en Chrome y Edge, con las voces del navegador o voces Piper sin conexión, con resaltado en la página, clic para leer y cola de lectura.</i></p>
+      <p><i>Lee en voz alta webs y PDF en Chrome, Edge y Firefox, con las voces del navegador o voces Piper sin conexión, con resaltado en la página, clic para leer y cola de lectura.</i></p>
       <p><sub>WXT · Vue 3 · Chrome TTS API · Piper · pdf.js</sub></p>
       <a href="https://chromewebstore.google.com/detail/simple-tts/mnnhakddcadkcichdgimoennpkfkcalk" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
+      &nbsp;
+      <a href="https://addons.mozilla.org/firefox/addon/simple-tts-reader/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
       &nbsp;
       <a href="https://simpletts.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Presentaci%C3%B3n-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Presentación"/></a>
       &nbsp;
@@ -256,6 +260,8 @@
       &nbsp;
       <a href="https://microsoftedge.microsoft.com/addons/detail/mcjncnocjmbagcieapepcjhliflfkboc" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
       &nbsp;
+      <a href="https://addons.mozilla.org/firefox/addon/devextractor/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
+      &nbsp;
       <a href="https://abdell.dev/proyectos/devextractor/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
@@ -266,6 +272,8 @@
       <a href="https://chromewebstore.google.com/detail/video-accessibility/gkegicinlfihnoblalflbjhiamghfgap" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
       <a href="https://microsoftedge.microsoft.com/addons/detail/aohimakjbmfmbkpjeemdogmhkedmfcaj" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
+      &nbsp;
+      <a href="https://addons.mozilla.org/firefox/addon/video-accessibility/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/video-accessibility/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
@@ -280,6 +288,8 @@
       &nbsp;
       <a href="https://microsoftedge.microsoft.com/addons/detail/jaopnejmdcpjbbhokgenmbgdlbkeagbc" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
       &nbsp;
+      <a href="https://addons.mozilla.org/firefox/addon/archive-viewer-for-reddit/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
+      &nbsp;
       <a href="https://abdell.dev/proyectos/reddit-archive/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
@@ -290,6 +300,8 @@
       <a href="https://chromewebstore.google.com/detail/dualroute/dncknellidppghfbonbigngaidncjigg" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
       <a href="https://microsoftedge.microsoft.com/addons/detail/cocinllgcpkllilefdfonfgioffaeihh" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
+      &nbsp;
+      <a href="https://addons.mozilla.org/firefox/addon/dualroute/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/dualroute/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
@@ -304,6 +316,8 @@
       &nbsp;
       <a href="https://microsoftedge.microsoft.com/addons/detail/kajenaghbhegojpjdmddpjdjccpagpfi" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
       &nbsp;
+      <a href="https://addons.mozilla.org/firefox/addon/cookie-blast/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
+      &nbsp;
       <a href="https://abdell.dev/proyectos/cookie-nuke/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
@@ -314,6 +328,8 @@
       <a href="https://chromewebstore.google.com/detail/subfetch-for-youtube/kdhbkkklpmmlcoljjefjbfcldgndebdc" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
       <a href="https://microsoftedge.microsoft.com/addons/detail/jmjfafgioeglebdakofmhhmddjhimpko" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
+      &nbsp;
+      <a href="https://addons.mozilla.org/firefox/addon/subfetch/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/subfetch/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
@@ -327,6 +343,8 @@
       <a href="https://chromewebstore.google.com/detail/youtube-like-shortcut/lcpkmnlnllegnfhanjoeeejmnhgpnclm" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
       <a href="https://microsoftedge.microsoft.com/addons/detail/olppmegmllahkaaomeoimppgkcaioami" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Edge-0078D7?style=for-the-badge" alt="Microsoft Edge"/></a>
+      &nbsp;
+      <a href="https://addons.mozilla.org/firefox/addon/like-shortcut-for-youtube/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
       &nbsp;
       <a href="https://abdell.dev/proyectos/youtube-like-shortcut/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
