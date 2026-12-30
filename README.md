@@ -131,7 +131,7 @@
 
 <div align="center">
 <details>
-<summary><b>Ver los otros 27 proyectos</b></summary>
+<summary><b>Ver los otros 28 proyectos</b></summary>
 <br>
 <h3 align="center">Aplicaciones web</h3>
 
@@ -460,6 +460,20 @@
       <a href="https://abdell.dev/proyectos/pages-deploy-kit/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3><img src="https://api.iconify.design/lucide/bell-ring.svg?color=%2358A6FF" width="24" align="absmiddle" /> pwa-update-flow</h3>
+      <p><i>Librería MIT que avisa de versiones nuevas en webs instalables sin recargar una pestaña con trabajo a medias. Para Nuxt, Vue o sin framework. La usan Cipher, Image Tools e Image Viewer.</i></p>
+      <p><sub>TypeScript · Vue · Nuxt · Service Worker · Web Locks</sub></p>
+      <a href="https://www.npmjs.com/package/pwa-update-flow" target="_blank"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/></a>
+      &nbsp;
+      <a href="https://github.com/abdell1999/pwa-update-flow" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código en GitHub"/></a>
+      &nbsp;
+      <a href="https://abdell.dev/proyectos/pwa-update-flow/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
+      <br><br>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
