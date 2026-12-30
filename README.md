@@ -210,7 +210,7 @@
     </td>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/file-text.svg?color=%2358A6FF" width="24" align="absmiddle" /> ABR PDF Tools</h3>
-      <p><i>Seis herramientas PDF en el navegador: comprimir hasta un tamaño máximo como 1 MB, unir, extraer, organizar, tachar datos de forma irreversible e inspeccionar. Sin subidas y funciona sin conexión.</i></p>
+      <p><i>Dieciséis herramientas PDF en el navegador: comprimir hasta 1 MB, unir, dividir, firmar, rellenar, tachar de forma irreversible, contraseña y PDF/A. Sin subidas y funciona sin conexión.</i></p>
       <p><sub>Nuxt 4 · pdf-lib · PDF.js · MozJPEG (WASM) · Web Workers</sub></p>
       <a href="https://pdf.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_web-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la web"/></a>
       &nbsp;
