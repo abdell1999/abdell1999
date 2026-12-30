@@ -152,6 +152,8 @@
       <p><sub>Nuxt 4 · ffmpeg.wasm · LibreOffice WASM · pdf-lib · PWA</sub></p>
       <a href="https://convert.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_web-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la web"/></a>
       &nbsp;
+      <a href="https://apps.microsoft.com/detail/9N2R1F8SX537" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Store-0078D7?style=for-the-badge" alt="Microsoft Store"/></a>
+      &nbsp;
       <a href="https://abdell.dev/proyectos/offline-converter/" target="_blank"><img src="https://img.shields.io/badge/C%C3%B3mo_est%C3%A1_hecho-00DC82?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Cómo está hecho"/></a>
       <br><br>
     </td>
