@@ -93,7 +93,7 @@
   <tr>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/audio-lines.svg?color=%2358A6FF" width="26" align="absmiddle" /> TranscribeLocal</h3>
-      <p><i>Transcribe audio y vídeo con Whisper dentro del navegador, y con TinyASR escribe mientras grabas. Corrección frase a frase, distinción de hablantes, resumen local y exportación a SRT, VTT y Markdown.</i></p>
+      <p><i>Transcribe audio y vídeo con Whisper dentro del navegador, y con TinyASR escribe mientras grabas. Distingue hablantes, resume y traduce a 88 idiomas en local, y exporta a SRT, VTT y Markdown.</i></p>
       <p><sub>Nuxt 4 · Transformers.js · WebGPU · WebAssembly · Web Workers</sub></p>
       <a href="https://transcribe.abdell.dev/" target="_blank"><img src="https://img.shields.io/badge/Abrir_la_web-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir la web"/></a>
       &nbsp;
