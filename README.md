@@ -245,8 +245,8 @@
     </td>
     <td align="center" valign="top" width="50%">
       <h3><img src="https://api.iconify.design/lucide/mic.svg?color=%2358A6FF" width="24" align="absmiddle" /> Simple TTS</h3>
-      <p><i>Lee en voz alta webs y PDF en Chrome, Edge y Firefox, con las voces del navegador o voces Piper sin conexión, con resaltado en la página, clic para leer y cola de lectura.</i></p>
-      <p><sub>WXT · Vue 3 · Chrome TTS API · Piper · pdf.js</sub></p>
+      <p><i>Lee en voz alta webs y PDF en Chrome, Edge y Firefox, con las voces del navegador o voces Piper y NeuTTS sin conexión, con resaltado en la página, clic para leer y cola de lectura.</i></p>
+      <p><sub>WXT · Vue 3 · Piper · NeuTTS · pdf.js</sub></p>
       <a href="https://chromewebstore.google.com/detail/simple-tts/mnnhakddcadkcichdgimoennpkfkcalk" target="_blank"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
       &nbsp;
       <a href="https://addons.mozilla.org/firefox/addon/simple-tts-reader/" target="_blank"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons"/></a>
